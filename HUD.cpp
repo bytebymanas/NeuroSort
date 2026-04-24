@@ -231,7 +231,7 @@ void HUD::draw(sf::RenderTarget& target) const {
     target.draw(topBar);
 
     // Title
-    target.draw(makeText("SMART SORTING STUDIO", 15,
+    target.draw(makeText("NEUROSORT", 15,
                           Palette::success, 16.f, 10.f));
 
     // Status

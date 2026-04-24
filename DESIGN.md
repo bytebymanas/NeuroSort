@@ -1,4 +1,4 @@
-# Smart Sorting Studio — CLI Design Tokens
+# NeuroSort — CLI Design Tokens
 
 ## Color Mapping (ANSI Terminal)
 - PRIMARY   (#A2FF00)  → \033[92m  (Bright Green)

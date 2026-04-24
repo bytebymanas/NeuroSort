@@ -48,7 +48,7 @@ struct AlgoInfo {
 };
 
 int main(int argc, char* argv[]) {
-    const std::string executablePath = (argc > 0) ? argv[0] : "./SmartSortingStudio";
+    const std::string executablePath = (argc > 0) ? argv[0] : "./NeuroSort";
     const std::string dataArgument = (argc > 1) ? argv[1] : "data.csv";
 
     const auto dataPath = resolveResourcePath(executablePath, dataArgument);
@@ -66,7 +66,7 @@ int main(int argc, char* argv[]) {
     };
 
     // ── SFML Window ────────────────────────────────────────────────────
-    sf::RenderWindow window(sf::VideoMode({1024u, 640u}), "Smart Sorting Studio",
+    sf::RenderWindow window(sf::VideoMode({1024u, 640u}), "NeuroSort",
                             sf::Style::Close | sf::Style::Titlebar);
     window.setFramerateLimit(60);
 

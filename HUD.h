@@ -13,7 +13,7 @@ struct CompResult {
     bool fastest;
 };
 
-// On-screen HUD for Smart Sorting Studio
+// On-screen HUD for NeuroSort
 class HUD {
 public:
     bool load(const std::string& fontPath);
