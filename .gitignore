@@ -1,0 +1,12 @@
+build/
+.vscode/
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+compile_commands.json
+*.exe
+*.dll
+*.pdb
+*.ilk
+.DS_Store
